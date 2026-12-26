@@ -1,12 +1,11 @@
 # Plavio updates
 
-Releases of the Plavio app for Android TV and phones (Android 9 or newer).
+The published files of the Plavio app for Android TV and phones (Android 9 or newer).
 
-- **Install:** open the latest release and download `Plavio-<version>.apk`.
-- **In-app updates:** Plavio reads `update.json` from the latest release here
-  (`https://github.com/arslanuxui/plavio-updates/releases/latest/download/update.json`) and offers new versions
+- **Install:** download the newest `Plavio-<version>.apk` from the [`apk`](apk) folder.
+- **In-app updates:** Plavio reads [`update.json`](update.json) from this repository's main branch
+  (`https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/update.json`) and offers new versions
   itself. This repository has to stay public for that to work.
 
-This repository holds only the release files. Each release has two files, with these exact names:
-`Plavio-<version>.apk` and `update.json`, under the tag `v<version>`. Don't mark a release as a draft or
-pre-release, since the app doesn't offer those.
+Versions up to 1.16.2 read `update.json` from the latest release here instead; the release v1.16.3 moves them
+over to this file. New versions are published by committing the APK and `update.json`, not as releases.
