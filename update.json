@@ -1,11 +1,12 @@
 {
-  "versionCode": 34,
-  "versionName": "1.16.3",
-  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Plavio-1.16.3.apk",
+  "versionCode": 35,
+  "versionName": "1.16.4",
+  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Plavio-1.16.4.apk",
   "size": 5131410,
-  "sha256": "46e757f6f0fa313df841541ec64c38126ef3de8e19b4ef1f07aef75dda4fd909",
+  "sha256": "e014a67772da05ee658039031456c254caaf8935d7a83fdd0a9b2419e12a7c64",
   "minSdk": 28,
   "notes": [
+    "Signing in on TV starts on the first field to fill in, and the keyboard opens only when you press OK; Next on the keyboard goes on to the next field, and a missing detail takes you straight to it",
     "Jumping forward in a film is much quicker: Plavio now loads up to two minutes ahead (as memory allows), so a jump into that plays at once, and other jumps start from the nearest frame instead of waiting",
     "Going back a few seconds is instant on TVs with enough memory",
     "Live TV opens and switches categories without a pause on big playlists: the channel lists are now made once, in the background, when the playlist loads",
