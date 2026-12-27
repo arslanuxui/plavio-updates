@@ -1,11 +1,12 @@
 {
-  "versionCode": 44,
-  "versionName": "1.21.0",
-  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.21.0.apk",
+  "versionCode": 45,
+  "versionName": "1.21.1",
+  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.21.1.apk",
   "size": 5380706,
-  "sha256": "28101707d60a028be27da002ec8bdf534f39a2f1ced41661542d6e6eff6d9b6b",
+  "sha256": "30c5b923fae937021f2e5ce054ff1494871af0ace5799fe0982338123f482819",
   "minSdk": 28,
   "notes": [
+    "Fixed Settings on TV: the list of sections now scrolls, so Categories, Watch history, Subtitles and App & updates can be reached with the remote",
     "Profiles: up to 5 people, each with their own favourites, My list, Continue watching and playlist, and Who's watching when Xavio opens (it can be switched off)",
     "A profile can have its own PIN; forgotten, the main profile's PIN removes it. The main profile's PIN is chosen again with your playlist's password or its whole M3U link",
     "Kids profiles: only Subtitles in Settings, and leaving Kids asks for the main profile's PIN",
