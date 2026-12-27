@@ -1,11 +1,12 @@
 {
-  "versionCode": 46,
-  "versionName": "1.21.2",
-  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.21.2.apk",
-  "size": 5397086,
-  "sha256": "ab46d1fbc6421af927fbe99857e0a9656d9a555f60eae1264568f5634febe65b",
+  "versionCode": 47,
+  "versionName": "1.22.0",
+  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.22.0.apk",
+  "size": 5429858,
+  "sha256": "29929c3edfc4519a4ee678906a479cd9c555fa4a3705550369ced7fcda9cf5fc",
   "minSdk": 28,
   "notes": [
+    "Profiles now come along with your playlist: sign in to the same playlist on your phone and TV and both have the same profiles, PINs, favourites, My list, Continue watching and locks. They are locked with the playlist's password before they leave the device, so Xavio's server can't read them. The first time, Xavio asks who watches. Anyone can add a profile without the main PIN: it asks for the playlist's password, or another playlist's login. Settings › Profiles has Sync now, the devices and Remove from Xavio's server.",
     "Parental controls no longer slow Settings down on big playlists: the categories to lock are listed a few at a time, Live TV, Movies and Series each on its own tab, and on phones on a page of their own",
     "Fixed Settings on TV: the list of sections now scrolls, so Categories, Watch history, Subtitles and App & updates can be reached with the remote",
     "Profiles: up to 5 people, each with their own favourites, My list, Continue watching and playlist, and Who's watching when Xavio opens (it can be switched off)",
