@@ -69,5 +69,6 @@
     "Pages you already opened come back faster, because their details are kept for a while",
     "The new Zarix logo on the app icon, the TV banner and inside the app"
   ],
-  "subdlKey": "subdl_LZR1CSE2IRucvSGsP1OlEOUUKbrgijqpUvkHVWuUkUo"
+  "subdlKey": "subdl_LZR1CSE2IRucvSGsP1OlEOUUKbrgijqpUvkHVWuUkUo",
+  "accountServer": "https://zarix.arslan-uxdesign.workers.dev"
 }
