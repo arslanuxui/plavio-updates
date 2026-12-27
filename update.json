@@ -1,12 +1,12 @@
 {
-  "versionCode": 40,
-  "versionName": "1.19.1",
-  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Zarix-1.19.1.apk",
+  "versionCode": 41,
+  "versionName": "1.19.2",
+  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Zarix-1.19.2.apk",
   "size": 5246698,
-  "sha256": "6998f964ab88af31a6a3bbca808f09efd80bb826c30c9833f95ea9cce6ebf1b9",
+  "sha256": "1a051e7fbf8bde10a76de4b9afdba6aab9115069db404a0c9d8f395b7c817d9c",
   "minSdk": 28,
   "notes": [
-    "Behind the scenes: signing a TV in from your phone is ready to turn on, and Zarix will never lock the app after a trial",
+    "Sign in on TV with your phone: scan the QR code, type your playlist on the phone, and the TV signs in by itself. \"Type it on the TV instead\" keeps the usual form",
     "Online subtitles are no longer added by themselves when a film starts: press CC+ and Find more subtitles online when you want them, so the day's free subtitles last longer. You can turn automatic subtitles back on in Settings › Subtitles",
     "Catch-up: watch earlier programmes from the start on channels where your provider keeps them (Xtream Codes logins)",
     "Live TV has a Catch-up list, and channels with catch-up show how many days they keep",
