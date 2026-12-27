@@ -1,11 +1,12 @@
 {
-  "versionCode": 41,
-  "versionName": "1.19.2",
-  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Zarix-1.19.2.apk",
-  "size": 5246698,
-  "sha256": "1a051e7fbf8bde10a76de4b9afdba6aab9115069db404a0c9d8f395b7c817d9c",
+  "versionCode": 42,
+  "versionName": "1.19.3",
+  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Zarix-1.19.3.apk",
+  "size": 5263082,
+  "sha256": "dc47d6d0fe815e64ff5c42e18bf7a836cb9927d2d65620b17997f810e53f9339",
   "minSdk": 28,
   "notes": [
+    "Fixed Sign out on TV: in the \"Sign out of Zarix?\" question, the remote's arrows now stay on Sign out and Cancel",
     "Sign in on TV with your phone: scan the QR code, type your playlist on the phone, and the TV signs in by itself. \"Type it on the TV instead\" keeps the usual form",
     "Online subtitles are no longer added by themselves when a film starts: press CC+ and Find more subtitles online when you want them, so the day's free subtitles last longer. You can turn automatic subtitles back on in Settings › Subtitles",
     "Catch-up: watch earlier programmes from the start on channels where your provider keeps them (Xtream Codes logins)",
