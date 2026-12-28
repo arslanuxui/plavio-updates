@@ -1,11 +1,12 @@
 {
-  "versionCode": 55,
-  "versionName": "1.27.0",
-  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.27.0.apk",
+  "versionCode": 56,
+  "versionName": "1.27.1",
+  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.27.1.apk",
   "size": 5462630,
-  "sha256": "155c15f44ec5521f949ffa65d93dfc9f22dca3ce62c6068cedeb43b9edb465cb",
+  "sha256": "7e909fbcb609034dd4c38e4566bf8e140f3d68573312d4eaad82043906b8f3f2",
   "minSdk": 28,
   "notes": [
+    "In the TV player, the arrow under the buttons now says what it does: ▲ ▼ change channel. A Kids profile's allowed categories show first when you open them.",
     "Adding a profile, Kids too, asks for no password and no PIN: a profile on the playlist already signed in just needs a name. A PIN can be added later from Settings › Profiles.",
     "What is on now and next is free on every channel, for good; the full TV guide is Premium. The Premium screen shows the trial price (lifetime $14.99 while the trial lasts, then $19.99, or $7.99 a year) and the day the trial ends. Prices come from Xavio's server.",
     "The first sign-in asks only for your own name: others, and Kids, are added later. On Who's watching, press and hold a profile (hold OK on a TV) to edit or delete it.",
