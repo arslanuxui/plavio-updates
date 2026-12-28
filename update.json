@@ -1,11 +1,12 @@
 {
-  "versionCode": 52,
-  "versionName": "1.24.3",
-  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.24.3.apk",
-  "size": 5462630,
-  "sha256": "d621c00194a438574ce7913cc7f2ca482e31ef911f4cca233617689c8ed22091",
+  "versionCode": 53,
+  "versionName": "1.25.0",
+  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.25.0.apk",
+  "size": 5462626,
+  "sha256": "c32595e002caa28c28ad9d35d893c5f5d7f08e8188600cb17b231942aaec9268",
   "minSdk": 28,
   "notes": [
+    "The first sign-in asks only for your own name: others, and Kids, are added later. On Who's watching, press and hold a profile (hold OK on a TV) to edit or delete it.",
     "Settings puts what you use most first: Profiles, Subtitles, Parental controls, Categories, Playlists, Watch history, then Playback, Account and App & updates.",
     "Settings › Profiles is simpler: the Remove from Xavio's server row is gone.",
     "Smoother with big playlists: what a Kids profile or hidden categories leave out is worked out away from the screen, so switching profiles doesn't stutter.",
