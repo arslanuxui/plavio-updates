@@ -1,11 +1,12 @@
 {
-  "versionCode": 51,
-  "versionName": "1.24.2",
-  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.24.2.apk",
-  "size": 5462626,
-  "sha256": "695e7889e5d29492684f3eac41e9b9809d8ac28f136a648a49eb4e4b550959b2",
+  "versionCode": 52,
+  "versionName": "1.24.3",
+  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.24.3.apk",
+  "size": 5462630,
+  "sha256": "d621c00194a438574ce7913cc7f2ca482e31ef911f4cca233617689c8ed22091",
   "minSdk": 28,
   "notes": [
+    "Settings puts what you use most first: Profiles, Subtitles, Parental controls, Categories, Playlists, Watch history, then Playback, Account and App & updates.",
     "Settings › Profiles is simpler: the Remove from Xavio's server row is gone.",
     "Smoother with big playlists: what a Kids profile or hidden categories leave out is worked out away from the screen, so switching profiles doesn't stutter.",
     "Kids profiles see only the categories allowed for them: Xavio picks children's ones to start, and the main profile can change them with its PIN. The first sign-in now always starts with your own profile; others come with Premium, and after the trial they wait, unchanged, until Premium is back. Settings has one Connected devices list for the profiles and for Premium, with add and remove.",
