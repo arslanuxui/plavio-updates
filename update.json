@@ -1,11 +1,12 @@
 {
-  "versionCode": 50,
-  "versionName": "1.24.1",
-  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.24.1.apk",
+  "versionCode": 51,
+  "versionName": "1.24.2",
+  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.24.2.apk",
   "size": 5462626,
-  "sha256": "858ab450c73771aa416bfb7fd7d9384fd242fbc7b43b868c559945d484652329",
+  "sha256": "695e7889e5d29492684f3eac41e9b9809d8ac28f136a648a49eb4e4b550959b2",
   "minSdk": 28,
   "notes": [
+    "Settings › Profiles is simpler: the Remove from Xavio's server row is gone.",
     "Smoother with big playlists: what a Kids profile or hidden categories leave out is worked out away from the screen, so switching profiles doesn't stutter.",
     "Kids profiles see only the categories allowed for them: Xavio picks children's ones to start, and the main profile can change them with its PIN. The first sign-in now always starts with your own profile; others come with Premium, and after the trial they wait, unchanged, until Premium is back. Settings has one Connected devices list for the profiles and for Premium, with add and remove.",
     "A playlist's profiles now go to 5 devices at most: Settings › Profiles lists them, and the main profile can remove one to make room. Ready for Premium: one payment will cover up to 5 TVs and phones, added with a code from Settings › Account and removed there, whatever playlist each one uses.",
