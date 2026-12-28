@@ -1,11 +1,12 @@
 {
-  "versionCode": 57,
-  "versionName": "1.27.2",
-  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.27.2.apk",
+  "versionCode": 58,
+  "versionName": "1.28.0",
+  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.28.0.apk",
   "size": 5462626,
-  "sha256": "4f9ba09f8af630db4e29958047674e8785190ae818fc7de4f78d086fe32d3d18",
+  "sha256": "2f67706924172042efe3d3cc205acc3a9a8e62a54a45e747a73b3d2258f97d12",
   "minSdk": 28,
   "notes": [
+    "Locked categories are now each profile's own: every profile, the main one too, locks and unlocks categories for itself with its own PIN, and the other profiles still see them. Adult-looking categories start locked for each profile. A profile without a PIN chooses one with its first lock.",
     "Fixed: a new phone signing in to a playlist that has profiles on another device now brings them along and asks who's watching, instead of starting a new profile.",
     "In the TV player, the arrow under the buttons now says what it does: ▲ ▼ change channel. A Kids profile's allowed categories show first when you open them.",
     "Adding a profile, Kids too, asks for no password and no PIN: a profile on the playlist already signed in just needs a name. A PIN can be added later from Settings › Profiles.",
