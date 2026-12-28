@@ -1,11 +1,12 @@
 {
-  "versionCode": 48,
-  "versionName": "1.23.0",
-  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.23.0.apk",
-  "size": 5446246,
-  "sha256": "56f5a0d119d9be859fa1df84e9b65206a6971e5122edc50f43fc812ef8a17e5e",
+  "versionCode": 49,
+  "versionName": "1.24.0",
+  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.24.0.apk",
+  "size": 5462626,
+  "sha256": "4cdaf755b2d6669f587ca97ca2cd7e9bc5a6dbd0415c5f201622557a8fa9e15e",
   "minSdk": 28,
   "notes": [
+    "Kids profiles see only the categories allowed for them: Xavio picks children's ones to start, and the main profile can change them with its PIN. The first sign-in now always starts with your own profile; others come with Premium, and after the trial they wait, unchanged, until Premium is back. Settings has one Connected devices list for the profiles and for Premium, with add and remove.",
     "A playlist's profiles now go to 5 devices at most: Settings › Profiles lists them, and the main profile can remove one to make room. Ready for Premium: one payment will cover up to 5 TVs and phones, added with a code from Settings › Account and removed there, whatever playlist each one uses.",
     "Profiles now come along with your playlist: sign in to the same playlist on your phone and TV and both have the same profiles, PINs, favourites, My list, Continue watching and locks. They are locked with the playlist's password before they leave the device, so Xavio's server can't read them. The first time, Xavio asks who watches. Anyone can add a profile without the main PIN: it asks for the playlist's password, or another playlist's login. Settings › Profiles has Sync now, the devices and Remove from Xavio's server.",
     "Parental controls no longer slow Settings down on big playlists: the categories to lock are listed a few at a time, Live TV, Movies and Series each on its own tab, and on phones on a page of their own",
