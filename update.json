@@ -1,11 +1,12 @@
 {
-  "versionCode": 59,
-  "versionName": "1.28.1",
-  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.28.1.apk",
+  "versionCode": 60,
+  "versionName": "1.28.2",
+  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.28.2.apk",
   "size": 5462626,
-  "sha256": "7a096a4177671a492946ad72b07d0cb29241fb2cc555f6112f4976a7584571f0",
+  "sha256": "6c36cd8d3df878316b5fb95066a94e16ccbcc0bbe3ff5b5dd8ac38a98d8a4743",
   "minSdk": 28,
   "notes": [
+    "Adult-looking categories are no longer hidden by themselves: every profile sees all categories until it switches some off.",
     "Locked categories need no PIN now: each profile, except Kids, switches its own categories on or off, and \"Locked\" in a list shows them again with a tap.",
     "Locked categories are now each profile's own: every profile, the main one too, locks and unlocks categories for itself with its own PIN, and the other profiles still see them. Adult-looking categories start locked for each profile. A profile without a PIN chooses one with its first lock.",
     "Fixed: a new phone signing in to a playlist that has profiles on another device now brings them along and asks who's watching, instead of starting a new profile.",
