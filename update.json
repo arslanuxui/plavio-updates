@@ -1,11 +1,13 @@
 {
-  "versionCode": 61,
-  "versionName": "1.28.3",
-  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.28.3.apk",
-  "size": 5462626,
-  "sha256": "d0c98075cc8cb81c78c4e2498ef3b1dd9f72bbbadaff0c7f0ced2af1d7e7cf35",
+  "versionCode": 62,
+  "versionName": "1.28.4",
+  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.28.4.apk",
+  "size": 5463762,
+  "sha256": "1ab25f05f02616cfd7e168bad9f6bf762dae66859c22928ec0d59f95b7f3757f",
   "minSdk": 28,
   "notes": [
+    "The Android TV banner now says Xavio, with the Xavio logo",
+    "Signing a TV in from your phone reads Xavio's address fresh as it opens, so a TV shows the new address at once",
     "Signing a TV in from your phone now uses Xavio's new address, app.xaviotv.workers.dev/tv",
     "Adult-looking categories are no longer hidden by themselves: every profile sees all categories until it switches some off.",
     "Locked categories need no PIN now: each profile, except Kids, switches its own categories on or off, and \"Locked\" in a list shows them again with a tap.",
