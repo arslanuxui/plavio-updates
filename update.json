@@ -1,13 +1,13 @@
 {
-  "versionCode": 63,
-  "versionName": "1.28.5",
-  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.28.5.apk",
+  "versionCode": 64,
+  "versionName": "1.28.6",
+  "apk": "https://raw.githubusercontent.com/arslanuxui/plavio-updates/main/apk/Xavio-1.28.6.apk",
   "size": 5463766,
-  "sha256": "b4ecdd51d57c12b7dddce20e9ce418b093a4c710e47674038bfec08faa0d8208",
+  "sha256": "084236f9eaeac4f94d623cb9af8a1f4b439cd619b4a47bead8ef66d5677b0c84",
   "minSdk": 28,
   "notes": [
+    "The name boxes for profiles now suggest English names: \"Like Emma\", and \"Like James or Grandma\"",
     "Channel logos with a see-through background no longer show the channel's initials behind them",
-    "The name box for a new profile now suggests \"Like Sara\"",
     "The Android TV banner now says Xavio, with the Xavio logo",
     "Signing a TV in from your phone reads Xavio's address fresh as it opens, so a TV shows the new address at once",
     "Signing a TV in from your phone now uses Xavio's new address, app.xaviotv.workers.dev/tv",
